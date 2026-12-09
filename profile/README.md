@@ -61,7 +61,7 @@ Security guarantees do not stop at compile time. Compiled artifacts are verified
 
 | Repository | Scope | Status |
 | :--- | :--- | :--- |
-| [ZNNLM](https://github.com/VersaNexusIX/ZNNLM) | Core C11 driver, unified `.zn` toolchain, Z3 verifier, standard libraries, benchmarks, and documentation | Active (v1.1.0) |
+| [ZNNLM](https://github.com/znnlm/ZNNLM) | Core C11 driver, unified `.zn` toolchain, Z3 verifier, standard libraries, benchmarks, and documentation | Active (v1.1.0) |
 | [.github](https://github.com/znnlm/.github) | Public organization profile, brand visual assets, and community defaults | Active |
 
 ## Current Scope and Engineering Roadmap
